@@ -109,13 +109,13 @@ body {
 
 .sobreMi {
     padding: 10px 12px;
-    margin-top: 50px;
+    margin-top: 10px;
     color: #F9FAFB;
 }
 
 @media (max-width: 991px) {
     .sobreMi {
-        padding: 60px 30px;
+        padding: 40px 30px;
     }
 }
 
@@ -132,7 +132,7 @@ body {
 }
 
 .skills {
-    margin: 170px auto;
+    margin: 110px auto;
     max-width: 1100px;
     text-align: center;
     font-family: Georgia, 'Times New Roman', Times, serif; 
@@ -162,10 +162,10 @@ body {
     padding: 50px;
     background: rgba(255,255,255, 0.05);
     border-radius: 8px;
+    transition: 0.3s;
 }
 
 .tarjeta:hover {
-    transition: 0.3s;
     transform: translateY(-3px)
 }
 
@@ -189,3 +189,57 @@ body {
     gap: 3rem;
     flex-wrap: wrap;
 }
+
+
+.contenedor-proyectos {
+    margin-top: 2rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.contenedor-proyectos h3 {
+    color: #00d2ff;
+    font-size: 1.8rem;
+    font-family: Georgia, 'Times New Roman', Times, serif; 
+}
+
+.card {
+    background-color: #1e293b;
+    border-radius: 8px;
+    border: none;
+    text-align: center;
+    transition: 0.3s;
+    margin-bottom: 8rem;
+}
+
+.card-body a {
+    text-decoration: none;
+}
+
+.card:hover {
+    transform: translateY(-3px)
+}
+
+span.badge.badge-color {
+    background-color: #0f3f5c;
+    color: #7dd3fc
+}
+
+.todo {
+    height: 110px;
+    background-color: #0f2942;
+    border-radius: 8px;
+}
+
+.ecommerce {
+    height: 110px;
+    background-color: #1a1a3a ;
+    border-radius: 8px;
+}
+
+.blog {
+    height: 110px;
+    background-color: #0f3d2e  ;
+    border-radius: 8px;
+}
+
